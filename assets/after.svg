@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720">
+    <rect width="1200" height="720" fill="#2f8155"/>
+    <circle cx="950" cy="160" r="190" fill="#ffffff" opacity=".08"/>
+    <circle cx="1030" cy="570" r="260" fill="#ffffff" opacity=".06"/>
+    <rect x="105" y="180" width="990" height="360" rx="34" fill="#ffffff" opacity=".10"/>
+    <text x="600" y="330" text-anchor="middle" fill="#ffffff" font-family="Arial" font-size="58" font-weight="700">AFTER</text>
+    <text x="600" y="395" text-anchor="middle" fill="#e8f4eb" font-family="Arial" font-size="28">Ready for continued use</text>
+    </svg>
